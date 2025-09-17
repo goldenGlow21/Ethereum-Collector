@@ -5,7 +5,7 @@ from web3 import Web3
 # 1. Connecting Infura RPC
 ############################################################################
 
-INFURA_URL = "https://mainnet.infura.io/v3/(API-Key)"  # Use your own API Key
+INFURA_URL = "https://mainnet.infura.io/v3/(API Key)"  # Use your own API Key
 w3 = Web3(Web3.HTTPProvider(INFURA_URL))
 
 if not w3.is_connected():
